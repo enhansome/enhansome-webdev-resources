@@ -252,7 +252,7 @@
                 "open_issues": 22,
                 "owner": "Qix-",
                 "repo": "color",
-                "stars": 4932,
+                "stars": 4933,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -273,7 +273,7 @@
                 "open_issues": 20,
                 "owner": "Fooidge",
                 "repo": "PleaseJS",
-                "stars": 2259,
+                "stars": 2260,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -380,7 +380,7 @@
                 "open_issues": 8,
                 "owner": "omgovich",
                 "repo": "colord",
-                "stars": 1906,
+                "stars": 1907,
                 "topics": [
                   "a11y",
                   "cmyk",
@@ -422,7 +422,7 @@
                 "open_issues": 15,
                 "owner": "d3",
                 "repo": "d3-color",
-                "stars": 428,
+                "stars": 429,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -492,7 +492,7 @@
                 "open_issues": 415,
                 "owner": "valor-software",
                 "repo": "ng2-file-upload",
-                "stars": 1892,
+                "stars": 1893,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -520,7 +520,7 @@
                 "open_issues": 19,
                 "owner": "verlok",
                 "repo": "vanilla-lazyload",
-                "stars": 7848,
+                "stars": 7849,
                 "topics": [
                   "hacktoberfest",
                   "iframes",
@@ -588,7 +588,7 @@
                 "open_issues": 109,
                 "owner": "tuupola",
                 "repo": "lazyload",
-                "stars": 8690,
+                "stars": 8689,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -752,7 +752,7 @@
                 "open_issues": 375,
                 "owner": "michalsnik",
                 "repo": "aos",
-                "stars": 28051,
+                "stars": 28053,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -815,7 +815,7 @@
                 "open_issues": 0,
                 "owner": "janpaepke",
                 "repo": "ScrollMagic",
-                "stars": 14966,
+                "stars": 14964,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -913,7 +913,7 @@
                 "open_issues": 136,
                 "owner": "alvarotrigo",
                 "repo": "fullPage.js",
-                "stars": 35348,
+                "stars": 35346,
                 "topics": [
                   "fullpage",
                   "fullscreen",
@@ -977,7 +977,7 @@
                 "open_issues": 262,
                 "owner": "Prinzhorn",
                 "repo": "skrollr",
-                "stars": 18382,
+                "stars": 18383,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -1117,7 +1117,7 @@
                 "open_issues": 2,
                 "owner": "sampotts",
                 "repo": "plyr",
-                "stars": 29976,
+                "stars": 29977,
                 "topics": [
                   "deprecated",
                   "html5-video",
@@ -1184,10 +1184,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T21:07:47Z",
-                "open_issues": 153,
+                "open_issues": 154,
                 "owner": "video-dev",
                 "repo": "hls.js",
-                "stars": 17070,
+                "stars": 17072,
                 "topics": [
                   "ecmascript6",
                   "hacktoberfest",
@@ -1295,7 +1295,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:51:27.915Z",
+    "last_updated": "2026-11-29T08:38:50.185Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful websites and resources for web developers",

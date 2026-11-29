@@ -723,16 +723,16 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | [Chroma.js](https://gka.github.io/chroma.js/)                                                                  | A versatile JavaScript library for color conversions and manipulation.            |
 | [TinyColor](https://github.com/bgrins/TinyColor) ⭐ 5,248 \| 🐛 110 \| 🌐 JavaScript \| 📅 2024-06-26           | A small, fast JavaScript library for color manipulation and conversion.           |
-| [Color.js](https://github.com/Qix-/color) ⭐ 4,932 \| 🐛 22 \| 🌐 JavaScript \| 📅 2026-10-02                   | A color conversion and manipulation library for JavaScript.                       |
-| [Please.js](https://github.com/Fooidge/PleaseJS) ⭐ 2,259 \| 🐛 20 \| 🌐 JavaScript \| 📅 2018-08-31            | JavaScript library for creating random pleasing colors and color schemes.         |
+| [Color.js](https://github.com/Qix-/color) ⭐ 4,933 \| 🐛 22 \| 🌐 JavaScript \| 📅 2026-10-02                   | A color conversion and manipulation library for JavaScript.                       |
+| [Please.js](https://github.com/Fooidge/PleaseJS) ⭐ 2,260 \| 🐛 20 \| 🌐 JavaScript \| 📅 2018-08-31            | JavaScript library for creating random pleasing colors and color schemes.         |
 | [React Color](https://casesandberg.github.io/react-color/)                                                     | A collection of color pickers built for React.                                    |
 | [React Colorful](https://omgovich.github.io/react-colorful/)                                                   | A tiny color picker component for React and Preact apps.                          |
 | [ngx-color](https://github.com/scttcper/ngx-color) ⚠️ Archived                                                 | A collection of color pickers for Angular.                                        |
 | [Vue Color](https://github.com/xiaokaike/vue-color) ⭐ 2,614 \| 🐛 8 \| 🌐 TypeScript \| 📅 2026-01-21          | A collection of color pickers for Vue.js.                                         |
 | [Vue2-Simple-Color](https://github.com/saintplay/vue-swatches) ⭐ 565 \| 🐛 5 \| 🌐 JavaScript \| 📅 2021-06-29 | A simple color picker for Vue.js.                                                 |
 | [Open Color](https://yeun.github.io/open-color/)                                                               | An open-source color scheme optimized for UI design, can be used in SASS.         |
-| [Colord](https://github.com/omgovich/colord) ⭐ 1,906 \| 🐛 8 \| 🌐 TypeScript \| 📅 2026-11-26                 | A tiny JavaScript library for high-performance color manipulation and conversion. |
-| [D3-Color](https://github.com/d3/d3-color) ⭐ 428 \| 🐛 15 \| 🌐 JavaScript \| 📅 2026-11-03                    | Color spaces and color manipulation for D3.js.                                    |
+| [Colord](https://github.com/omgovich/colord) ⭐ 1,907 \| 🐛 8 \| 🌐 TypeScript \| 📅 2026-11-26                 | A tiny JavaScript library for high-performance color manipulation and conversion. |
+| [D3-Color](https://github.com/d3/d3-color) ⭐ 429 \| 🐛 15 \| 🌐 JavaScript \| 📅 2026-11-03                    | Color spaces and color manipulation for D3.js.                                    |
 
 <p align="right"><a href="#table-of-contents">[🡅 back to top]</a></p>
 
@@ -759,7 +759,7 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | [Uppy](https://uppy.io/)                                                                                                 | Modular file uploader with support for resumable uploads and multiple integrations. |
 | [react-dropzone](https://react-dropzone.js.org/)                                                                         | React component for handling drag-and-drop file uploads.                            |
 | [ngx-file-drop](https://www.npmjs.com/package/ngx-file-drop)                                                             | Angular component for drag-and-drop file uploads.                                   |
-| [ng2-file-upload](https://github.com/valor-software/ng2-file-upload) ⭐ 1,892 \| 🐛 415 \| 🌐 TypeScript \| 📅 2026-10-07 | Angular file upload library with support for multiple files and progress tracking.  |
+| [ng2-file-upload](https://github.com/valor-software/ng2-file-upload) ⭐ 1,893 \| 🐛 415 \| 🌐 TypeScript \| 📅 2026-10-07 | Angular file upload library with support for multiple files and progress tracking.  |
 
 <p align="right"><a href="#table-of-contents">[🡅 back to top]</a></p>
 
@@ -803,9 +803,9 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | Library                                                                                                                    | Description                                                                        |
 | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | [Glide.js](https://glidejs.com/)                                                                                           | A responsive and touch-friendly JavaScript slider for creating image carousels.    |
-| [Vanilla LazyLoad](https://github.com/verlok/vanilla-lazyload) ⭐ 7,848 \| 🐛 19 \| 🌐 JavaScript \| 📅 2026-11-04          | A lightweight, dependency-free lazy loading library for images and other content.  |
+| [Vanilla LazyLoad](https://github.com/verlok/vanilla-lazyload) ⭐ 7,849 \| 🐛 19 \| 🌐 JavaScript \| 📅 2026-11-04          | A lightweight, dependency-free lazy loading library for images and other content.  |
 | [PhotoSwipe](https://github.com/dimsemenov/photoswipe) ⭐ 25,310 \| 🐛 175 \| 🌐 JavaScript \| 📅 2025-12-04                | A JavaScript image gallery for mobile and desktop with touch gestures.             |
-| [LazyLoad by Tuupola](https://github.com/tuupola/lazyload) ⭐ 8,690 \| 🐛 109 \| 🌐 JavaScript \| 📅 2023-12-05             | A fast and lightweight lazy loading library for images and iframes.                |
+| [LazyLoad by Tuupola](https://github.com/tuupola/lazyload) ⭐ 8,689 \| 🐛 109 \| 🌐 JavaScript \| 📅 2023-12-05             | A fast and lightweight lazy loading library for images and iframes.                |
 | [LightGallery](https://www.lightgalleryjs.com/)                                                                            | A powerful and lightweight JavaScript image and video gallery plugin.              |
 | [PhotoSwipe](https://photoswipe.com/)                                                                                      | A JavaScript image gallery with touch gestures for mobile and desktop.             |
 | [Fancybox](https://fancyapps.com/fancybox/)                                                                                | A flexible and responsive lightbox script for displaying images, videos, and more. |
@@ -821,14 +821,14 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | Library                                                                                                                   | Description                                                               |
 | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | [ScrollReveal](https://github.com/jlmakes/scrollreveal) ⭐ 22,474 \| 🐛 41 \| 🌐 JavaScript \| 📅 2026-11-11               | A library to animate elements as they scroll into view.                   |
-| [AOS (Animate On Scroll)](https://github.com/michalsnik/aos) ⭐ 28,051 \| 🐛 375 \| 🌐 JavaScript \| 📅 2024-03-26         | Animate elements on your website as you scroll.                           |
+| [AOS (Animate On Scroll)](https://github.com/michalsnik/aos) ⭐ 28,053 \| 🐛 375 \| 🌐 JavaScript \| 📅 2024-03-26         | Animate elements on your website as you scroll.                           |
 | [Parallax.js](https://github.com/pixelcog/parallax.js) ⭐ 3,523 \| 🐛 47 \| 🌐 JavaScript \| 📅 2022-05-11                 | A simple, lightweight parallax scrolling library.                         |
 | [Rellax](https://github.com/dixonandmoe/rellax) ⭐ 7,115 \| 🐛 77 \| 🌐 HTML \| 📅 2024-08-24                              | A buttery smooth parallax library for any website.                        |
-| [ScrollMagic](https://github.com/janpaepke/ScrollMagic) ⭐ 14,966 \| 🐛 0 \| 🌐 TypeScript \| 📅 2026-11-04                | A JavaScript library for magical scroll interactions.                     |
+| [ScrollMagic](https://github.com/janpaepke/ScrollMagic) ⭐ 14,964 \| 🐛 0 \| 🌐 TypeScript \| 📅 2026-11-04                | A JavaScript library for magical scroll interactions.                     |
 | [Locomotive Scroll](https://github.com/locomotivemtl/locomotive-scroll) ⭐ 8,901 \| 🐛 7 \| 🌐 TypeScript \| 📅 2026-11-16 | A smooth scrolling library built on the Intersection Observer API.        |
 | [React Scroll](https://github.com/fisshy/react-scroll) ⭐ 4,393 \| 🐛 229 \| 🌐 JavaScript \| 📅 2025-02-19                | React components for smooth scrolling navigation.                         |
 | [Ngx Page Scroll](https://github.com/Nolanus/ngx-page-scroll) ⭐ 469 \| 🐛 30 \| 🌐 TypeScript \| 📅 2026-07-16            | Angular service for smooth scrolling to elements.                         |
-| [FullPage.js](https://github.com/alvarotrigo/fullPage.js) ⭐ 35,348 \| 🐛 136 \| 🌐 JavaScript \| 📅 2026-09-20            | Create full-screen scrolling websites with sections that scroll.          |
+| [FullPage.js](https://github.com/alvarotrigo/fullPage.js) ⭐ 35,346 \| 🐛 136 \| 🌐 JavaScript \| 📅 2026-09-20            | Create full-screen scrolling websites with sections that scroll.          |
 | [Parallax Scroll](https://github.com/jscottsmith/react-scroll-parallax) ⭐ 2,989 \| 🐛 8 \| 🌐 TypeScript \| 📅 2026-10-28 | React components for scrolling/parallax effects.                          |
 | [Skrollr](https://github.com/Prinzhorn/skrollr) ⚠️ Archived                                                               | Stand-alone parallax scrolling JavaScript library for mobile and desktop. |
 
@@ -853,10 +853,10 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | [Plyr](https://plyr.io/)                                                                                                 | A simple, customizable, and lightweight HTML5 media player for video, audio, and more.                                                       |
 | [React Player](https://github.com/cookpete/react-player) ⭐ 10,296 \| 🐛 68 \| 🌐 TypeScript \| 📅 2026-10-03             | A React component for playing a variety of URLs, including YouTube, Facebook, and Vimeo videos.                                              |
 | [React Video](https://github.com/pedronauck/react-video) ⭐ 274 \| 🐛 9 \| 🌐 JavaScript \| 📅 2026-11-10                 | A simple React component for embedding video players.                                                                                        |
-| [React Plyr](https://github.com/sampotts/plyr) ⭐ 29,976 \| 🐛 2 \| 🌐 JavaScript \| 📅 2026-10-21                        | A React wrapper for the Plyr HTML5 media player.                                                                                             |
+| [React Plyr](https://github.com/sampotts/plyr) ⭐ 29,977 \| 🐛 2 \| 🌐 JavaScript \| 📅 2026-10-21                        | A React wrapper for the Plyr HTML5 media player.                                                                                             |
 | [ng-video](https://www.npmjs.com/package/ng-video)                                                                       | A lightweight Angular library for embedding and controlling HTML5 videos.                                                                    |
 | [Vue-Video-Player](https://github.com/surmon-china/vue-video-player) ⭐ 5,430 \| 🐛 200 \| 🌐 TypeScript \| 📅 2022-08-23 | A Vue.js video player based on Video.js with additional features like live streaming support.                                                |
-| [HLS.js](https://github.com/video-dev/hls.js) ⭐ 17,070 \| 🐛 153 \| 🌐 TypeScript \| 📅 2026-11-23                       | A JavaScript library that plays HLS video directly in the browser without needing Flash or plugins.                                          |
+| [HLS.js](https://github.com/video-dev/hls.js) ⭐ 17,072 \| 🐛 154 \| 🌐 TypeScript \| 📅 2026-11-23                       | A JavaScript library that plays HLS video directly in the browser without needing Flash or plugins.                                          |
 | [Vue-Plyr](https://github.com/redxtech/vue-plyr) ⭐ 781 \| 🐛 140 \| 🌐 JavaScript \| 📅 2023-01-07                       | A Vue.js wrapper for the Plyr video player.                                                                                                  |
 | [Vue-Core-Video-Player](https://github.com/core-player/vue-core-video-player) ⭐ 478 \| 🐛 71 \| 🌐 Vue \| 📅 2023-01-04  | A lightweight video player for Vue.js applications.                                                                                          |
 | [Vime](https://vimejs.com/)                                                                                              | A customizable media player built with web components, usable with Vue.js and other frameworks.                                              |
@@ -904,7 +904,7 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | [Loading.io CSS](https://loading.io/css/)                                                                 | Variety of CSS-based loaders and spinners.      |
 | [Three Dots](https://nzbin.github.io/three-dots/)                                                         | Collection of three dot CSS loading animations. |
 | [Whirl](https://whirl.netlify.app/)                                                                       | Collection of CSS loading animations.           |
-| [CSS Loaders GitHub](https://github.com/lukehaas/css-loaders) ⭐ 7,043 \| 🐛 21 \| 🌐 CSS \| 📅 2025-02-21 | GitHub repository with CSS loaders.             |
+| [CSS Loaders GitHub](https://github.com/lukehaas/css-loaders) ⭐ 7,042 \| 🐛 21 \| 🌐 CSS \| 📅 2025-02-21 | GitHub repository with CSS loaders.             |
 | [CSS Loaders Site](https://cssloaders.github.io/)                                                         | Site with a variety of CSS loaders.             |
 
 <p align="right"><a href="#table-of-contents">[🡅 back to top]</a></p>
@@ -1123,4 +1123,4 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
