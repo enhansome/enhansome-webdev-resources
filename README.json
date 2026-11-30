@@ -228,7 +228,7 @@
                 "open_issues": 110,
                 "owner": "bgrins",
                 "repo": "TinyColor",
-                "stars": 5248,
+                "stars": 5249,
                 "topics": [
                   "color",
                   "javascript"
@@ -450,7 +450,7 @@
                 "open_issues": 214,
                 "owner": "eligrey",
                 "repo": "FileSaver.js",
-                "stars": 21955,
+                "stars": 21954,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -516,11 +516,11 @@
                 "id": 26447951,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-04T23:37:32Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-30T09:40:08Z",
+                "open_issues": 18,
                 "owner": "verlok",
                 "repo": "vanilla-lazyload",
-                "stars": 7849,
+                "stars": 7850,
                 "topics": [
                   "hacktoberfest",
                   "iframes",
@@ -722,7 +722,7 @@
                 "open_issues": 41,
                 "owner": "jlmakes",
                 "repo": "scrollreveal",
-                "stars": 22474,
+                "stars": 22472,
                 "topics": [
                   "animation",
                   "css",
@@ -752,7 +752,7 @@
                 "open_issues": 375,
                 "owner": "michalsnik",
                 "repo": "aos",
-                "stars": 28053,
+                "stars": 28051,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -794,7 +794,7 @@
                 "open_issues": 77,
                 "owner": "dixonandmoe",
                 "repo": "rellax",
-                "stars": 7115,
+                "stars": 7116,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -815,7 +815,7 @@
                 "open_issues": 0,
                 "owner": "janpaepke",
                 "repo": "ScrollMagic",
-                "stars": 14964,
+                "stars": 14962,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -977,7 +977,7 @@
                 "open_issues": 262,
                 "owner": "Prinzhorn",
                 "repo": "skrollr",
-                "stars": 18383,
+                "stars": 18382,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -1005,7 +1005,7 @@
                 "open_issues": 24,
                 "owner": "mattboldt",
                 "repo": "typed.js",
-                "stars": 16280,
+                "stars": 16277,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.170Z"
@@ -1059,7 +1059,7 @@
                 "open_issues": 68,
                 "owner": "cookpete",
                 "repo": "react-player",
-                "stars": 10296,
+                "stars": 10297,
                 "topics": [
                   "audio",
                   "dailymotion",
@@ -1146,7 +1146,7 @@
                 "open_issues": 200,
                 "owner": "surmon-china",
                 "repo": "videojs-player",
-                "stars": 5430,
+                "stars": 5431,
                 "topics": [
                   "dash-player",
                   "flv-player",
@@ -1184,10 +1184,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T21:07:47Z",
-                "open_issues": 154,
+                "open_issues": 157,
                 "owner": "video-dev",
                 "repo": "hls.js",
-                "stars": 17072,
+                "stars": 17074,
                 "topics": [
                   "ecmascript6",
                   "hacktoberfest",
@@ -1295,7 +1295,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T08:38:50.185Z",
+    "last_updated": "2026-11-30T09:45:29.094Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful websites and resources for web developers",
@@ -1304,7 +1304,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2024-11-22T11:42:34Z",
-      "open_issues": 26,
+      "open_issues": 25,
       "owner": "ItzAshOffcl",
       "repo": "awesome-webdev-resources",
       "stars": 233,
